@@ -448,3 +448,7 @@ div .end i {
 .faq details[open] summary span {
     transform: rotate(45deg);
 }
+
+@media (max-width: 425px) {
+    
+}
